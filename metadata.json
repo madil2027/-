@@ -1,0 +1,8 @@
+{
+  "name": "Remix محراب",
+  "description": "تطبيق مواقيت الصلاة الدقيق وتنبيهات الأذان المتقدمة بأصوات متعددة لكل صلاة وتحديد القبلة فلكياً",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

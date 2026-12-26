@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">محراب</string>
+    <string name="app_tagline">مواقيت الصلاة بدقة فلكية وتنبيهات الأذان والقبلة</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">المواقيت</string>
+    <string name="nav_qibla">القبلة</string>
+    <string name="nav_calendar">الفلك</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Prayers -->
+    <string name="prayer_fajr">الفجر</string>
+    <string name="prayer_sunrise">الشروق</string>
+    <string name="prayer_dhuhr">الظهر</string>
+    <string name="prayer_asr">العصر</string>
+    <string name="prayer_maghrib">المغرب</string>
+    <string name="prayer_isha">العشاء</string>
+
+    <!-- Notifications & Channels -->
+    <string name="channel_adhan_name">تنبيهات الأذان</string>
+    <string name="channel_adhan_desc">إشعارات دخول وقت الصلاة مع تشغيل صوت الأذان المخصص لكل صلاة</string>
+    <string name="channel_pre_alert_name">التنبيه المسبق للصلاة</string>
+    <string name="channel_pre_alert_desc">تذكير هادئ قبل وقت الأذان بعدد الدقائق المحدد</string>
+    <string name="notif_action_stop">إيقاف الأذان</string>
+    <string name="notif_action_snooze">تذكير بعد 5 د</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_hero_sky">خلفية مسجد تحت سماء فلكية عند الغسق</string>
+    <string name="cd_kaaba_emblem">أيقونة الكعبة المشرفة لاتجاه القبلة</string>
+    <string name="cd_location_button">تحديد أو تغيير الموقع الجغرافي</string>
+    <string name="cd_refresh_gps">تحديث الإحداثيات عبر GPS</string>
+    <string name="cd_alert_settings">ضبط تنبيه وصوت الأذان</string>
+    <string name="cd_preview_sound">معاينة الصوت</string>
+    <string name="cd_stop_preview">إيقاف المعاينة</string>
+    <string name="cd_qibla_compass">بوصلة تحديد اتجاه القبلة</string>
+</resources>
